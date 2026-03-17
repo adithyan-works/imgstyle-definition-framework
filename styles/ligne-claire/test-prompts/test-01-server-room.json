@@ -1,0 +1,102 @@
+{
+  "test_name": "Server Room Discovery (Type B — Focused)",
+  "test_date": "2026-03-05",
+  "model": "[both]",
+  "prompt": {
+    "overview": "A single IT administrator standing in a doorway, dwarfed by a massive room filled with towering server racks stretching to the ceiling, in Herge ligne claire comic illustration style.",
+    "style": {
+      "medium": "2D ink illustration, ligne claire (clear line) comic style",
+      "reference_feel": "Herge / Tintin — like the observatory telescope scene. Dramatic scale contrast between tiny human and massive technical environment.",
+      "linework": {
+        "presence": "every shape outlined",
+        "weight": "uniform medium weight — no variation in thickness anywhere",
+        "color": "pure black ink",
+        "notes": "Clean, precise, mechanical. Server rack details (blinking lights, cable routing, ventilation grilles) drawn with technical accuracy."
+      },
+      "shading": {
+        "type": "none inside shapes",
+        "notes": "Flat color fills only. No gradients."
+      },
+      "texture": "none — completely clean, no noise, no grain",
+      "rendering": "precise, technical — server racks drawn with engineering accuracy, every panel and vent detailed",
+      "era_feel": "modern server hardware but room has retro architectural details — arched doorway, vintage floor tiles"
+    },
+    "composition": {
+      "framing": "dramatic interior perspective — doorway in lower-left, server racks towering and receding into depth",
+      "camera": "low angle looking up at the server racks, emphasizing their height",
+      "depth_layers": [
+        "foreground: the doorway frame and the small IT admin figure",
+        "midground: first row of server racks with blinking status lights and cable runs",
+        "background: rows of racks receding into the distance, overhead cable trays, ceiling infrastructure"
+      ],
+      "balance": "dominated by the server racks — the human is intentionally small",
+      "layout_note": "Full bleed illustration — fill entire canvas edge to edge."
+    },
+    "scene": {
+      "setting": "large enterprise server room / data center",
+      "main_landmarks": [
+        "towering server racks in rows",
+        "overhead cable management trays",
+        "blinking LED status lights on server faces"
+      ],
+      "props": [
+        "server racks with detailed front panels showing drive bays and status LEDs",
+        "overhead cable trays with bundled cables",
+        "a small rolling tool cart near the door",
+        "floor tiles in a raised-floor grid pattern",
+        "a clipboard hanging on the wall near the door",
+        "a fire extinguisher mounted on the wall"
+      ]
+    },
+    "characters": {
+      "count": "1",
+      "look": "Herge-style — small figure with simple dot eyes, minimal face features. Normal adult proportions.",
+      "detail_contrast": "Character tiny and simplified, server room massive and technically detailed",
+      "wardrobe": "emerald green polo shirt, beige pants, lanyard with badge",
+      "activities": [
+        "standing in doorway looking up at the towering racks with slight surprise marks above head"
+      ]
+    },
+    "color_palette": {
+      "mood": "Cool and technical with warm accent on the character",
+      "dominant_colors": [
+        "cool blue-gray #72a5cf for server rack faces",
+        "warm beige #e0d5c8 for walls and floor tiles",
+        "emerald #618d57 for status LEDs and the admin's shirt",
+        "red-orange #eb6548 for a few alert status LEDs",
+        "yellow #f8ba51 for warm doorway light spilling in"
+      ],
+      "rules": [
+        "Every shape filled with ONE flat color inside its black outline",
+        "No gradients within shapes",
+        "Strong color separation between adjacent areas"
+      ]
+    },
+    "typography": {
+      "include_text": false
+    },
+    "negative_prompt": [
+      "soft shading",
+      "airbrush effects",
+      "gradient fills or blending",
+      "line weight variation",
+      "sketchy or loose linework",
+      "3D rendering",
+      "photorealistic",
+      "anime or manga style",
+      "watercolor effects",
+      "painterly texture",
+      "noise or grain",
+      "drop shadows",
+      "glow effects",
+      "blur or depth of field",
+      "cinematic lighting",
+      "chibi proportions"
+    ]
+  },
+  "output_specifications": {
+    "aspect_ratio": "16:9",
+    "format": "PNG",
+    "canvas": "fill edge-to-edge, no frames, no borders"
+  }
+}
